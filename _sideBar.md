@@ -1,4 +1,4 @@
 # Rezervace
 
--[osoby]()
--[pokoje]()
+- [osoby]()
+- [pokoje]()
