@@ -5,6 +5,9 @@
 - [překrývající se rozsahy]()
 
 # Pokoje
+- [typy pokojů]()
+- [pokoje]()
+
 # Rezervace
 - [osoby]()
 - [pokoje]()
