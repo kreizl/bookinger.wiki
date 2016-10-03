@@ -1,0 +1,6 @@
+# Pokoje
+Pokoje jsou základem pro ceníky a vůbec celý rezervační systém. Rozlišujeme [Typy pokojů - sloupec RoomTypes](https://docs.google.com/spreadsheets/d/1Fr_kSWErYFeMk67g3T0KLM4FW3f2dxVnlQaWCRP8LEo/edit#gid=0) a [Pokoje - sloupec Rooms](https://docs.google.com/spreadsheets/d/1Fr_kSWErYFeMk67g3T0KLM4FW3f2dxVnlQaWCRP8LEo/edit#gid=0). **Pokoje** jsou již instancemi **Typu pokoje**. Z toho vyplývá že pokud má ubytovací zařízení více pokojů stejného typu, budeme potřebovat založit jeden **Typ pokoje** a poté už jen přidat takový počet **Pokojů**, který odpovídá situaci ubytovacího zažízení.
+
+Tento přístup nám zajistí mnohem jednodužší přiřazování cen, než kdybychom ceny přiřazovali pro každý pokoj. Výhodou také je, že pokoje sdílí parametry dané **Typem pokoje** a tyto parametry mohou každý rozšířit. Dále je pak možné v případech, kdy se klient vrací opakovaně nechat klienta vybrat konkrétní pokoj, protože klient chce opět totožný pokoj.
+
+Při vykreslování obsazenosti jsme také schopni třeba vyznačit tento konkrétní pokoj, nebo třeba na něj navést odkazem, nebo u něj zobrazit fotogalerii, popis atd..
