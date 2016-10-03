@@ -1,5 +1,5 @@
 # Ceník
-- [rozsah ceníku]()
+- [rozsah ceníku](/kreizl/bookinger/wiki/Rozsah-cen%C3%ADku)
 - [rozsah ceníku - opakující se dny]()
 - [skrytí rozsahu]()
 - [překrývající se rozsahy]()
