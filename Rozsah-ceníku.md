@@ -13,6 +13,7 @@ Rozsahy jsou nezávislé na ceně pokojů, počtu osob. Pokud pohneme s rozsahem
  - leden [1.1 - 31.12]
  - únor [1.2 - 28.2]
   - únor-weekends []
+
 # Opakovač dní v týdnu (PriceListRangeRepeator)
 **id | id_range | day_number**
  
