@@ -1,3 +1,2 @@
-Rezervace
 -[osoby]()
 -[pokoje]()
