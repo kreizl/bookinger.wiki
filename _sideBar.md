@@ -1,4 +1,3 @@
 # Rezervace
-
 - [osoby]()
 - [pokoje]()
