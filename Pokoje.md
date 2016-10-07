@@ -1,6 +1,9 @@
-# Pokoje
-Pokoje jsou základem pro ceníky a vůbec celý rezervační systém. Rozlišujeme [Typy pokojů - sloupec RoomTypes](https://docs.google.com/spreadsheets/d/1Fr_kSWErYFeMk67g3T0KLM4FW3f2dxVnlQaWCRP8LEo/edit#gid=0) a [Pokoje - sloupec Rooms](https://docs.google.com/spreadsheets/d/1Fr_kSWErYFeMk67g3T0KLM4FW3f2dxVnlQaWCRP8LEo/edit#gid=0). **Pokoje** jsou již instancemi **Typu pokoje**. Z toho vyplývá že pokud má ubytovací zařízení více pokojů stejného typu, budeme potřebovat založit jeden **Typ pokoje** a poté už jen přidat takový počet **Pokojů**, který odpovídá situaci ubytovacího zažízení.
+# Pokoje (Rooms)
 
-Tento přístup nám zajistí mnohem jednodužší přiřazování cen, než kdybychom ceny přiřazovali pro každý pokoj. Výhodou také je, že pokoje sdílí parametry dané **Typem pokoje** a tyto parametry mohou každý rozšířit. Dále je pak možné v případech, kdy se klient vrací opakovaně nechat klienta vybrat konkrétní pokoj, protože klient chce opět totožný pokoj.
+**DB: t_rooms**
 
-Při vykreslování obsazenosti jsme také schopni třeba vyznačit tento konkrétní pokoj, nebo třeba na něj navést odkazem, nebo u něj zobrazit fotogalerii, popis atd..
+Pokoje reprezentují instance [typů pokojů](). V aplikaci existuje vždy více instancí, než typů. Pro každý pokoj, který budeme chtít mít v rezervaci, musí být vytvořena minimálně jedna jeho instance, aby se mohl v rezervaci zobrazit.
+
+Smyslem instancí pokojů je nabídnout zákazníkovi možnost zarezervovat si přesně konktrétní pokoj. Samozřejmě že administrátor mu může přidělit jakoukoliv instanci pokoje, který není v daný termín obsazený. Systém automaticky přiděluje instance v rezervaci. Pokud bude toto chtít administrátor změnit, bude muset manuálně vybrat instanci.
+
+Každému vytvořenému pokoji bude možné přidat samostatný popis, číslo pokoje v rámci ubytovacího zařízení a fotogalerii*.
