@@ -6,6 +6,7 @@
 
 # Pokoje
 - [typy pokojů](/kreizl/bookinger/wiki/Typy-pokojů)
+- [parametry pokojů]()
 - [pokoje](/kreizl/bookinger/wiki/Pokoje)
 
 # Rezervace
