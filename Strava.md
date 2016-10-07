@@ -2,4 +2,10 @@
 
 **DB: t_food**
 
-Je to ceník stravy. Každý typ osoby může mít jinou cenu. Výchozí cena stravy je určena v databázi id_person = 0.
+Strava sama o sobě slouží pouze na pojmenování stravy (bez stravy, polopenze) a určení výchozí ceny.
+
+# Ceník stravy (FoodPrices)
+
+**DB: t_foodprices**
+
+Při založení stravy se musí automaticky přidat do ceníku tolik záznamů, kolik máme typů osob. 
