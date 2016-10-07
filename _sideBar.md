@@ -9,5 +9,6 @@
 - [pokoje]()
 
 # Rezervace
+- [rezervace](/kreizl/bookinger/wiki/Rezervace)
 - [osoby]()
 - [pokoje]()
