@@ -5,7 +5,7 @@
 - [cenové hladiny](/kreizl/bookinger/wiki/Cenové-hladiny)
 
 # Pokoje
-- [typy pokojů]()
+- [typy pokojů](/kreizl/bookinger/wiki/Typy-pokojů)
 - [pokoje](/kreizl/bookinger/wiki/Pokoje)
 
 # Rezervace
