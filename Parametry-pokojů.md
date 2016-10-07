@@ -1,6 +1,6 @@
 # Parametry pokojů
 
-**DB: t_roomtypesparams**
+**DB: t_roomtypesparams**, propojovací tabulka **t_roomtypestoparams**
 
 Zdroj piktogramů pokojů. Piktogramy jsou v rámci UI sjednoceny. Systém je dodáván se sadou piktogramů.
 
