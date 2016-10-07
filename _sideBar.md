@@ -10,5 +10,5 @@
 
 # Rezervace
 - [rezervace](/kreizl/bookinger/wiki/Rezervace)
-- [osoby]()
+- [hosté](/kreizl/bookinger/wiki/Osoby-v-rezervaci)
 - [pokoje]()
