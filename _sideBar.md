@@ -2,6 +2,7 @@
 - [ceny](/kreizl/bookinger/wiki/Ceny)
 - [rozsah ceníku](/kreizl/bookinger/wiki/Rozsah-ceníku)
 - [výjímky rozsahu ceníku](/kreizl/bookinger/wiki/Výjímky-rozsahu-ceníku)
+- [cenové hladiny](/kreizl/bookinger/wiki/Cenové-hladiny)
 
 # Pokoje
 - [typy pokojů]()
