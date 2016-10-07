@@ -7,6 +7,7 @@ Rozdělení účtů v rámci systému:
 ***
 
 - Přihlašování do systému se řídí accountem
+ - account může mít podúčty
 - Fakturace se aplikuje na account
 - Klíč patří accountu
 - Napříč rezervacemi se pracuje s referencí na hotel
