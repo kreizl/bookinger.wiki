@@ -1,4 +1,4 @@
-# Osoby v rezervaci (PersonsInBookingRoom)
+# Hosté v rezervaci (PersonsInBookingRoom)
 
 **DB: t_personsinbookingroom**
 
