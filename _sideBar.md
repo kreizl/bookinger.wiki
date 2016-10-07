@@ -12,5 +12,6 @@
 - [rezervace](/kreizl/bookinger/wiki/Rezervace)
 - [hosté](/kreizl/bookinger/wiki/Hosté-v-rezervaci)
 - [pokoje](/kreizl/bookinger/wiki/Pokoje-v-rezervaci)
+- [služby](/kreizl/bookinger/wiki/Služby)
 - [záznam změn](/kreizl/bookinger/wiki/Záznam-změn-v-rezervaci)
 - [status](/kreizl/bookinger/wiki/Status-rezervace)
