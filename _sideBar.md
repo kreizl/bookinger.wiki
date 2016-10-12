@@ -17,3 +17,8 @@
 - [služby](/kreizl/bookinger/wiki/Služby)
 - [záznam změn](/kreizl/bookinger/wiki/Záznam-změn-v-rezervaci)
 - [status](/kreizl/bookinger/wiki/Status-rezervace)
+
+# Nastavení
+- [nastavení]()
+- [skupiny nastavení]()
+- [vlastnosti nastavení]()
