@@ -6,3 +6,5 @@ Motivací k tomuto je co nejméně režírovat aplikaci v případě, že přibu
 
 Aby to bylo všechno přehledné, jednotlivé parametry nastavení jsou zařazeny do kategorie nastavení.
 Takto by mělo fungovat nastavení typu ANO/NE. 
+
+Nastavení pro účty v aplikaci (account) + nastavení se váže na tarif.
